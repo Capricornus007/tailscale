@@ -47,7 +47,7 @@ require (
 	github.com/pires/go-proxyproto v0.16.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/safchain/ethtool v0.7.0
-	github.com/sagernet/sing v0.9.7-0.20261022215834-56e8e9fb54a4
+	github.com/sagernet/sing v0.9.7-0.20261110095940-27b73774b240
 	github.com/sagernet/sing-tun v0.9.7-0.20261022224154-1af57d7f3a23
 	github.com/sagernet/wireguard-go v0.0.8-0.20261022215849-fdf0ad046586
 	github.com/skip2/go-qrcode v0.0.0-20200617195104-da1b6568686e
@@ -62,17 +62,17 @@ require (
 	github.com/toqueteos/webbrowser v1.2.1
 	go4.org/mem v0.0.0-20240501181205-ae6ca9944745
 	go4.org/netipx v0.0.0-20260823151212-3075585bcbeb
-	golang.org/x/crypto v0.58.0
-	golang.org/x/exp v0.0.0-20261014143641-f0251eb4aa3e
-	golang.org/x/mod v0.42.0
-	golang.org/x/net v0.61.0
+	golang.org/x/crypto v0.59.1-0.20261123192653-4dc4fb521066
+	golang.org/x/exp v0.0.0-20261124000051-d6646c509b6d
+	golang.org/x/mod v0.43.1-0.20261112161916-2b553c8b61bf
+	golang.org/x/net v0.63.1-0.20261119175338-fd4c9ad54137
 	golang.org/x/oauth2 v0.37.0
-	golang.org/x/sync v0.24.0
-	golang.org/x/sys v0.49.0
-	golang.org/x/term v0.47.0
-	golang.org/x/text v0.43.0
+	golang.org/x/sync v0.25.0
+	golang.org/x/sys v0.50.1-0.20261120131340-d4690d67735d
+	golang.org/x/term v0.48.0
+	golang.org/x/text v0.44.1-0.20261117190556-9e7a977af666
 	golang.org/x/time v0.16.0
-	golang.org/x/tools v0.52.0
+	golang.org/x/tools v0.53.1-0.20261123215244-e10a8136e8de
 	golang.zx2c4.com/wireguard/windows v1.1.1
 )
 
