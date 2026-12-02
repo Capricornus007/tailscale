@@ -12,13 +12,13 @@ require (
 	github.com/cilium/ebpf v0.22.0
 	github.com/coder/websocket v1.8.15
 	github.com/coreos/go-iptables v0.8.0
-	github.com/creachadair/taskgroup v0.14.4
+	github.com/creachadair/taskgroup v0.14.5
 	github.com/dblohm7/wingoes v0.0.0-20260526185140-fb298caac7ca
 	github.com/digitalocean/go-smbios v0.0.0-20180907143718-390a4f403a8e
 	github.com/djherbis/times v1.6.0
 	github.com/fatih/color v1.19.0
 	github.com/fogleman/gg v1.3.0
-	github.com/fxamacker/cbor/v2 v2.9.6
+	github.com/fxamacker/cbor/v2 v2.10.0
 	github.com/gaissmai/bart v0.30.0
 	github.com/go-json-experiment/json v1.27.2
 	github.com/go-ole/go-ole v1.3.0
@@ -31,7 +31,7 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/gorilla/csrf v1.7.3
 	github.com/hdevalence/ed25519consensus v0.2.0
-	github.com/huin/goupnp v1.3.0
+	github.com/huin/goupnp v1.3.1
 	github.com/insomniacslk/dhcp v0.0.0-20261014062924-c6bb46ad3f3a
 	github.com/jellydator/ttlcache/v3 v3.4.1
 	github.com/jsimonetti/rtnetlink v1.4.2
