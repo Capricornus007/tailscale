@@ -53,7 +53,7 @@ require (
 	github.com/sourcegraph/go-diff v0.11.0
 	github.com/tailscale/certstore v0.1.1-0.20260409135935-3638fb84b77d
 	github.com/tailscale/go-winio v0.0.0-20231025203758-c4f33415bf55
-	github.com/tailscale/hujson v0.0.0-20260727124030-b80ff77dac4f
+	github.com/tailscale/hujson v0.0.0-20261128205455-cb690bbf4833
 	github.com/tailscale/netlink v1.1.1-0.20240822203006-4d49adab4de7
 	github.com/tailscale/peercred v0.0.0-20250107143737-35a0c7bd7edc
 	github.com/tailscale/web-client-prebuilt v0.0.0-20260917222731-e0ed2d0d0fea
@@ -62,7 +62,7 @@ require (
 	go4.org/mem v0.0.0-20240501181205-ae6ca9944745
 	go4.org/netipx v0.0.0-20260823151212-3075585bcbeb
 	golang.org/x/crypto v0.59.1-0.20261123192653-4dc4fb521066
-	golang.org/x/exp v0.0.0-20261124000051-d6646c509b6d
+	golang.org/x/exp v0.0.0-20261201173642-769317750722
 	golang.org/x/mod v0.43.1-0.20261112161916-2b553c8b61bf
 	golang.org/x/net v0.63.1-0.20261119175338-fd4c9ad54137
 	golang.org/x/oauth2 v0.37.0
@@ -71,7 +71,7 @@ require (
 	golang.org/x/term v0.48.0
 	golang.org/x/text v0.44.1-0.20261117190556-9e7a977af666
 	golang.org/x/time v0.16.0
-	golang.org/x/tools v0.53.1-0.20261123215244-e10a8136e8de
+	golang.org/x/tools v0.53.1-0.20261126161324-9b1bd87ef490
 	golang.zx2c4.com/wireguard/windows v1.1.1
 )
 
@@ -103,5 +103,5 @@ require (
 	golang.org/x/image v0.47.0 // indirect
 	golang.zx2c4.com/wintun v0.0.0-20230126152724-0fa3db229ce2 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
-	software.sslmate.com/src/go-pkcs12 v0.4.0 // indirect
+	software.sslmate.com/src/go-pkcs12 v0.7.4 // indirect
 )
