@@ -65,7 +65,7 @@ require (
 	golang.org/x/exp v0.0.0-20261201173642-769317750722
 	golang.org/x/mod v0.43.1-0.20261112161916-2b553c8b61bf
 	golang.org/x/net v0.63.1-0.20261119175338-fd4c9ad54137
-	golang.org/x/oauth2 v0.37.0
+	golang.org/x/oauth2 v0.38.0
 	golang.org/x/sync v0.25.0
 	golang.org/x/sys v0.50.1-0.20261120131340-d4690d67735d
 	golang.org/x/term v0.48.0
@@ -100,7 +100,7 @@ require (
 	github.com/u-root/uio v0.0.0-20240224005618-d2acac8f3701 // indirect
 	github.com/vishvananda/netns v0.0.5 // indirect
 	github.com/x448/float16 v0.8.4 // indirect
-	golang.org/x/image v0.47.0 // indirect
+	golang.org/x/image v0.48.0 // indirect
 	golang.zx2c4.com/wintun v0.0.0-20230126152724-0fa3db229ce2 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	software.sslmate.com/src/go-pkcs12 v0.7.4 // indirect
